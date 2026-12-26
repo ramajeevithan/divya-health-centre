@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-10-02T03:37:20.896Z",
+  "base_url": "http://localhost:8901",
+  "tests": [
+    {
+      "name": "home returns 200 and resolves the effective document.title",
+      "status": "passed",
+      "detail": "document.title resolved to \"Divya Health Care Center\""
+    },
+    {
+      "name": "all main sections are present",
+      "status": "passed",
+      "detail": "all 9 sections present by id"
+    },
+    {
+      "name": "about block shows clinic welcome and doctor name",
+      "status": "passed",
+      "detail": "about block text verified"
+    },
+    {
+      "name": "header nav anchors resolve and relative links return 200",
+      "status": "passed",
+      "detail": "checked 11 unique hrefs"
+    },
+    {
+      "name": "footer shows address, phone and a Google Maps iframe",
+      "status": "passed",
+      "detail": "footer contact verified; maps iframe src=\"https://www.google.com/maps?q=Divya+Health+Centre,+East+Maada+Street,+Kanchipuram,+Tamil+Nadu+631502&output=embed\""
+    },
+    {
+      "name": "doctor login page loads with username/password form",
+      "status": "passed",
+      "detail": "#loginForm with required #username (text) and #password (password)"
+    },
+    {
+      "name": "hero carousel (Bootstrap) has 3 slides and advances",
+      "status": "passed",
+      "detail": "3 slides; active slide changed after next-button click"
+    },
+    {
+      "name": "testimonials Swiper slider advances",
+      "status": "passed",
+      "detail": "3 original slides; realIndex advanced on slideNext()"
+    },
+    {
+      "name": "gallery lightbox opens on item click",
+      "status": "passed",
+      "detail": "GLightbox overlay opened from gallery item"
+    },
+    {
+      "name": "FAQ accordion expands and collapses each answer",
+      "status": "passed",
+      "detail": "all 7 FAQ questions toggle their collapse targets (two share #faq6)"
+    },
+    {
+      "name": "stat counters animate from 0 to their targets",
+      "status": "passed",
+      "detail": "counters reached targets [2, 2, 2, 10]"
+    },
+    {
+      "name": "mobile nav toggle shows and hides the mobile menu",
+      "status": "passed",
+      "detail": "hamburger toggles #navbar.navbar-mobile and the icon class"
+    },
+    {
+      "name": "back-to-top button appears on scroll and returns to top",
+      "status": "passed",
+      "detail": ".back-to-top activates after scroll and returns to top on click; note: #whatsapp-widget overlaps it, intercepting real pointer clicks"
+    },
+    {
+      "name": "WhatsApp floating button links to wa.me and ripples on click",
+      "status": "passed",
+      "detail": "href=\"https://wa.me/9176576586\"; click appends ripple span"
+    },
+    {
+      "name": "symptom checker: 6 symptoms, selection, and result messages",
+      "status": "skipped",
+      "detail": "SKIPPED: cdnjs (react/react-dom/babel) unreachable from test sandbox"
+    },
+    {
+      "name": "virtual tour: all 5 organs update name and description",
+      "status": "skipped",
+      "detail": "SKIPPED: cdnjs (react/react-dom/babel) unreachable from test sandbox"
+    },
+    {
+      "name": "education center: 3 topics each show their content panel",
+      "status": "skipped",
+      "detail": "SKIPPED: cdnjs (react/react-dom/babel) unreachable from test sandbox"
+    },
+    {
+      "name": "feedback form validates rating and attempts submit",
+      "status": "passed",
+      "detail": "rating-required alert verified; submit attempted with rating set"
+    },
+    {
+      "name": "no console errors or page errors on / and /Doctor/",
+      "status": "failed",
+      "detail": "REAL ERRORS: local request failed: http://localhost:8901/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?dd67030699838ea613ee6dbda90effa6 :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?dd67030699838ea613ee6dbda90effa6 :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-regular-400.woff2 :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-solid-900.woff2 :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/boxicons/fonts/boxicons.woff2 :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/boxicons/fonts/boxicons.woff2 :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff?dd67030699838ea613ee6dbda90effa6 :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff?dd67030699838ea613ee6dbda90effa6 :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-regular-400.ttf :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-regular-400.ttf :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-solid-900.ttf :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/fontawesome-free/webfonts/fa-solid-900.ttf :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/boxicons/fonts/boxicons.woff :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/boxicons/fonts/boxicons.woff :: net::ERR_ABORTED | local request failed: http://localhost:8901/assets/vendor/boxicons/fonts/boxicons.ttf :: HTTP 404 | local request failed: http://localhost:8901/assets/vendor/boxicons/fonts/boxicons.ttf :: net::ERR_ABORTED || excluded environmental external failures: [fonts.googleapis.com, cdnjs.cloudflare.com, accounts.google.com, lh3.googleusercontent.com]"
+    },
+    {
+      "name": "every image on the page returns HTTP 200",
+      "status": "passed",
+      "detail": "checked 18 unique img srcs"
+    },
+    {
+      "name": "all local CSS and JS references return HTTP 200",
+      "status": "passed",
+      "detail": "checked 16 stylesheets + 13 scripts"
+    }
+  ]
+}
