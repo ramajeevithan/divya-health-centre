@@ -217,3 +217,49 @@ body.modern-home #footer .footer-top h3,body.modern-home #footer .footer-top h4,
 body.modern-home #footer .footer-top a:hover{color:var(--dhc-aqua)}
 body.modern-home .back-to-top{background:var(--dhc-brand)}
 body.modern-home .back-to-top:hover{background:var(--dhc-teal-hover)}
+
+/* ===== D Dark Premium Teal — content unchanged ===== */
+body.modern-home{background:#031716;color:#e6f7f5}
+body.modern-home #topbar{background:#02100f!important;color:#99f6e4;border-bottom:1px solid rgba(94,234,212,.35);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+body.modern-home #header{background:rgba(3,23,22,.88)!important;backdrop-filter:blur(20px);border-bottom:1px solid rgba(94,234,212,.28);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+body.modern-home .navbar a{color:#e6f7f5!important;text-transform:uppercase;letter-spacing:.1em}
+body.modern-home .navbar a:hover{color:#5eead4!important}
+body.modern-home #header .logo img{background:#fff;border-radius:14px;padding:4px}
+body.modern-home #hero{height:auto;min-height:100svh;background:#031716}
+body.modern-home #hero .carousel,body.modern-home #hero .carousel-inner{position:relative;inset:auto}
+body.modern-home #heroCarousel .carousel-item{position:relative;inset:auto;min-height:100svh;align-items:flex-end;background-size:cover;box-shadow:inset 0 0 0 100vmax rgba(2,16,15,.58)}
+body.modern-home #heroCarousel .carousel-item::before{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(2,16,15,.97),rgba(4,47,46,.68) 52%,rgba(15,118,110,.16)),radial-gradient(760px 480px at 82% 18%,rgba(94,234,212,.38),transparent 66%);z-index:1}
+body.modern-home #heroCarousel .carousel-item .container{position:relative;z-index:2;max-width:1220px;padding:190px 28px 112px}
+body.modern-home #heroCarousel h2{font-size:clamp(3.2rem,8vw,6.8rem);text-transform:uppercase;color:#5eead4;text-shadow:0 0 42px rgba(94,234,212,.45)}
+body.modern-home #heroCarousel p{max-width:860px!important;background:rgba(3,23,22,.72)!important;border:1px solid rgba(94,234,212,.55);border-radius:30px!important;padding:40px!important;backdrop-filter:blur(20px);box-shadow:0 40px 110px rgba(0,0,0,.62),0 0 60px rgba(15,118,110,.28)}
+body.modern-home #heroCarousel .cine-lead{display:block;font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.02;font-weight:800;letter-spacing:-.035em;color:#fff;margin-bottom:22px}
+body.cine-js .cine-reveal{opacity:0;transform:translateY(46px);transition:opacity .85s ease,transform .85s cubic-bezier(.16,1,.3,1)}
+body.cine-js .cine-reveal.cine-in{opacity:1;transform:none}
+body.modern-home main{background:radial-gradient(1000px 560px at 10% 0%,rgba(15,118,110,.34),transparent 60%),#031716}
+body.modern-home .section-title h2{color:#fff;font-size:clamp(2.8rem,6vw,5rem);text-transform:uppercase;line-height:.96}
+body.modern-home .section-title p{color:#b7e4dd}
+body.modern-home #container{background:#072927!important;border:1px solid rgba(94,234,212,.35);box-shadow:0 40px 110px rgba(0,0,0,.5)!important;color:#e6f7f5}
+body.modern-home #container>header{background:linear-gradient(120deg,#02100f,#0f766e)!important}
+body.modern-home #container .about{background:#072927!important;color:#e6f7f5}
+body.modern-home .mission,body.modern-home .about .services{background:#0b3532!important;color:#e6f7f5}
+body.modern-home .about h2,body.modern-home .mission h3{color:#5eead4!important}
+body.modern-home .dashboard2024_card,body.modern-home #services .icon-box,body.modern-home #departments .tab-content,body.modern-home .testimonial-item,body.modern-home .faq-list li{background:#072927!important;color:#e6f7f5;border:1px solid rgba(94,234,212,.32);box-shadow:0 30px 84px rgba(0,0,0,.42)}
+body.modern-home #services,body.modern-home #doctor,body.modern-home #gallery,body.modern-home #testimonials,body.modern-home #faq,body.modern-home #departments{background:transparent}
+body.modern-home #services .title a,body.modern-home #services .description li,body.modern-home #departments p,body.modern-home #departments li,body.modern-home .testimonial-item p{color:#d7f3ef}
+body.modern-home #services .icon-box:hover{transform:translateY(-12px);box-shadow:0 40px 100px rgba(0,0,0,.55),0 0 44px rgba(94,234,212,.28)}
+body.modern-home .dashboard2024_number{color:#5eead4;font-size:4rem!important;font-weight:800}
+body.modern-home #doctor h2{color:#5eead4!important;font-size:clamp(2.8rem,6vw,5rem);text-transform:uppercase}
+body.modern-home #doctor .profile{max-width:1080px!important;flex-direction:row!important;padding:0!important;overflow:hidden;background:#072927!important;border:1px solid rgba(94,234,212,.4);border-radius:40px!important;text-align:left}
+body.modern-home #doctor .profile-img{flex:0 0 42%;max-width:42%;width:42%!important;height:auto!important;min-height:520px;border:0!important;border-radius:0!important;margin:0!important;filter:contrast(1.06) saturate(.92)}
+body.modern-home #doctor .profile-info{flex:1;padding:56px!important;background:#072927!important;color:#e6f7f5}
+body.modern-home #doctor .profile-info h3{color:#5eead4;font-size:2.8rem;line-height:1.05}
+body.modern-home #doctor .profile-info p{color:#d7f3ef}
+body.modern-home #cta{border-radius:44px;margin:0 20px;background:linear-gradient(120deg,#02100f,#115e59)!important;border:1px solid rgba(94,234,212,.55);box-shadow:0 0 70px rgba(15,118,110,.35)}
+body.modern-home #cta h3{font-size:clamp(2.7rem,6vw,5.2rem);text-transform:uppercase;line-height:.96}
+body.modern-home .tiless{border:1px solid rgba(94,234,212,.45);box-shadow:0 34px 90px rgba(0,0,0,.5)}
+body.modern-home #gallery .section-title h2{color:#fff}
+body.modern-home .gallery-slider .swiper-slide img{border:3px solid rgba(94,234,212,.55);border-radius:30px}
+body.modern-home #education-center,body.modern-home #virtual-tour,body.modern-home #symptom-checker{background:#072927!important;color:#e6f7f5}
+body.modern-home #footer .footer-top{background:#02100f!important;border-top:1px solid rgba(94,234,212,.35)}
+@media(max-width:768px){body.modern-home #heroCarousel .carousel-item .container{padding:178px 16px 104px}body.modern-home #heroCarousel p{padding:30px 24px!important}body.modern-home #doctor .profile{flex-direction:column!important}body.modern-home #doctor .profile-img{flex:none;max-width:100%;width:100%!important;min-height:370px;height:370px!important}.mobile-action-bar a{color:#fff!important}}
+@media(prefers-reduced-motion:reduce){body.cine-js .cine-reveal{opacity:1;transform:none;transition:none}}
