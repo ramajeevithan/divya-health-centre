@@ -319,3 +319,51 @@ body.modern-home #footer .footer-top{border-radius:48px 48px 0 0}
 body.modern-home #doctor .profile-img{flex:0 0 44%;max-width:44%}
 body.modern-home #doctor .profile-info{flex:1 1 56%}
 @media (max-width:768px){body.modern-home #doctor .profile-img{flex:none;max-width:100%}}
+
+/* ===== Icon fix: vendor icon-font files are missing from the repo (CSS loads,
+   woff2/woff fall back to HTML), so bi/bx/fa glyphs rendered as tofu boxes.
+   Replace with inline-SVG data URIs / system glyphs. Content unchanged. ===== */
+body.modern-home .bi::before,body.modern-home .bx::before,
+body.modern-home .fa::before,body.modern-home .fas::before,body.modern-home .far::before{
+  font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-weight:700}
+/* Carousel arrows: visible SVG chevrons in 52px circles, 64px tap columns */
+body.modern-home #heroCarousel .carousel-control-prev,
+body.modern-home #heroCarousel .carousel-control-next{width:64px;min-width:64px;opacity:1;z-index:7}
+body.modern-home #heroCarousel .carousel-control-prev-icon,
+body.modern-home #heroCarousel .carousel-control-next-icon{
+  width:52px;height:52px;padding:0;border-radius:50%;
+  background-color:rgba(255,255,255,.96);background-size:26px 26px;
+  background-position:center;background-repeat:no-repeat;
+  border:2px solid rgba(15,118,110,.45);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+body.modern-home #heroCarousel .carousel-control-prev-icon{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f766e' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E")}
+body.modern-home #heroCarousel .carousel-control-next-icon{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f766e' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E")}
+body.modern-home #heroCarousel .carousel-control-prev-icon::before,
+body.modern-home #heroCarousel .carousel-control-next-icon::before{content:none!important}
+/* Topbar clock + phone */
+body.modern-home #topbar .bi-clock{display:inline-block;width:17px;height:17px;vertical-align:-3px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;background-position:center}
+body.modern-home #topbar .bi-clock::before{content:none!important}
+body.modern-home #topbar .bi-phone::before{content:"\260E";font-size:15px}
+/* Mobile menu hamburger / close: 44px tap target */
+body.modern-home .mobile-nav-toggle{width:44px;height:44px;min-width:44px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23115759' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 7h16M4 12h16M4 17h16'/%3E%3C/svg%3E");background-size:27px 27px;
+  background-position:center;background-repeat:no-repeat}
+body.modern-home .mobile-nav-toggle::before{content:none!important}
+body.modern-home .mobile-nav-toggle.bi-x{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
+/* Remaining icon-font glyphs -> system characters */
+body.modern-home .bi-chevron-down::before{content:"\2304"}
+body.modern-home .bi-chevron-up::before{content:"\2303"}
+body.modern-home .bi-arrow-up-short::before{content:"\2191";color:#fff;font-size:22px}
+body.modern-home .back-to-top{width:44px;height:44px}
+body.modern-home .bx-chevron-right::before{content:"\203A"}
+body.modern-home .bxs-quote-alt-left::before{content:"\201C"}
+body.modern-home .bxs-quote-alt-right::before{content:"\201D"}
+body.modern-home .fa-star::before{content:"\2605"}
+body.modern-home .fa-user-md::before{content:"\2695"}
+body.modern-home .fa-hospital::before{content:"\271A"}
+body.modern-home .fa-flask::before{content:"\2697"}
+body.modern-home .fa-award::before{content:"\2605"}
+body.modern-home .fa-wheelchair::before{content:"\267F"}
+body.modern-home .fa-pills::before{content:"\271A"}
+body.modern-home .fa-hospital-user::before{content:"\271A"}
+body.modern-home .fa-notes-medical::before{content:"\2630"}
