@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 20px;
-    background-color: #9b2890;
+    background-color: #0f766e;
 }
 
 .imagescontainer {
@@ -12,7 +12,7 @@ body {
 }
 
 .tiless {
-     background-color: #9b2890;
+     background-color: #0f766e;
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     overflow: hidden;
